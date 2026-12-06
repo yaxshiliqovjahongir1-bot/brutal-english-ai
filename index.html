@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <title>BRUTAL ENGLISH AI</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">B</div><div><div class="brand-main">BRUTAL</div><div class="brand-sub">ENGLISH AI</div></div></div>
+      <span class="status"><i></i> AI LEARNING STUDIO</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow">YOUR PERSONAL ENGLISH TRAINER</div>
+        <h1>Stop guessing.<br><span>Start improving.</span></h1>
+        <p>Practise English, get precise corrections, and understand every mistake in English and Uzbek.</p>
+      </section>
+
+      <section class="settings panel">
+        <div class="section-head"><div><div class="eyebrow">01 / TRAINING SETUP</div><h2>Choose your training mode</h2></div><span class="pill">PERSONALIZED</span></div>
+        <div class="settings-grid">
+          <label>CEFR LEVEL
+            <select id="level"><option>A1</option><option selected>A2</option><option>B1</option><option>B2</option><option>C1</option><option>C2</option></select>
+          </label>
+          <label>TEACHER PERSONALITY
+            <select id="teacher">
+              <option>Friendly</option><option>Gentle</option><option>Neutral</option><option>Strict</option><option selected>Brutal Angry</option>
+            </select>
+          </label>
+          <label>EXPLANATION LANGUAGE
+            <select id="language"><option selected>English + Uzbek</option><option>Uzbek only</option><option>English only</option></select>
+          </label>
+        </div>
+      </section>
+
+      <section class="chat panel">
+        <div class="chat-head">
+          <div><div class="eyebrow">02 / LIVE PRACTICE</div><h2>Speaking & Grammar Coach</h2></div>
+          <span class="live"><i></i> READY</span>
+        </div>
+        <div class="chat-tools">
+          <button class="quick" data-prompt="Give me an IELTS Speaking Part 1 question and evaluate my answer.">IELTS Speaking</button>
+          <button class="quick" data-prompt="Give me a grammar exercise suitable for my CEFR level.">Grammar exercise</button>
+          <button class="quick" data-prompt="Teach me five useful English words with Uzbek translations and examples.">Vocabulary</button>
+          <button class="quick" id="voiceToggle" type="button" aria-pressed="true">🔊 Voice reply: ON</button>
+        </div>
+        <div id="messages" class="messages" aria-live="polite">
+          <article class="message bot"><div class="avatar">B</div><div class="bubble"><strong>BRUTAL ENGLISH AI</strong><p>Welcome. Introduce yourself in 3–4 English sentences. I will correct your grammar and explain the mistakes in English and Uzbek.</p><small>Start practising · Boshlash vaqti</small></div></article>
+        </div>
+        <div id="error" class="error" hidden></div>
+        <form id="chatForm" class="composer">
+          <textarea id="prompt" rows="2" maxlength="4000" placeholder="Write your answer in English… / Javobingizni ingliz tilida yozing…" required></textarea>
+          <button id="mic" type="button" aria-label="Speak" title="Gapirish / Speak">🎤</button>
+          <button id="send" type="submit" aria-label="Send message"><span>➤</span></button>
+        </form>
+        <div class="footnote">Your messages are sent to the configured AI service. Do not enter passwords or sensitive personal information.</div>
+      </section>
+      <footer>BRUTAL ENGLISH AI <span>•</span> Built for consistent practice</footer>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
